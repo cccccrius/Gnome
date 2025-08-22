@@ -1,2 +1,3 @@
-sudo apt purge -y rhythmbox totem && sudo apt install -y vlc x264 gnome-weather p7zip-full p7zip-rar
+gsettings set org.gnome.desktop.input-sources sources "[('xkb', 'fr+azerty')]"
+sudo apt purge -y rhythmbox totem && sudo apt install -y curl wget bzip2 xournal ofono exfatprogs openjdk-21-jre pdfsam imagemagick gparted gufw nwipe libfuse2t64 hdparm snap snapd detox libavcodec-extra61 libavcodec-extra gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-plugins-ugly unrar rar fonts-liberation ttf-mscorefonts-installer okular cifs-utils onlyoffice-desktopeditors vlc x264 x265 flatpak transmission-gtk gnome-software gnome-packagekit gnome-tweaks gnome-software-plugin-flatpak gnome-software-plugin-snap gnome-software-plugin-fwupd gnome-software-plugin-deb gnome-shell-extension-manager gnome-weather dconf-editor 7zip p7zip-full p7zip-rar file-roller
 sudo apt autoremove
